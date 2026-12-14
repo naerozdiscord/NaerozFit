@@ -1,4 +1,4 @@
-const CACHE='naerozfit-mxn0bmqd';const FILES=["./","./apple-touch-icon.png","./icon-192.png","./icon-512.png","./icon.svg","./index-BAPyniOO.js","./index-C8fiAzqn.css","./index.html","./manifest.webmanifest"];
+const CACHE='naerozfit-mxn0d508';const FILES=["./","./apple-touch-icon.png","./icon-192.png","./icon-512.png","./icon.svg","./index-C8fiAzqn.css","./index-z87WlroR.js","./index.html","./manifest.webmanifest"];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==location.origin)return;
